@@ -1,26 +1,7 @@
 {
   "description": "HighDegree Marketing Newsletter",
   "name": "SerpLabSEO",
-  "pages": [
-    {
-      "date": "2026-10-16T19:58:08",
-      "modified": "2026-10-16T20:25:17",
-      "slug": "about",
-      "title": "About SerpLabSEO"
-    },
-    {
-      "date": "2026-04-22T08:34:37",
-      "modified": "2026-04-22T08:34:39",
-      "slug": "seo-glossary",
-      "title": "Complete SEO Glossary"
-    },
-    {
-      "date": "2025-11-25T17:02:22",
-      "modified": "2026-04-04T20:48:14",
-      "slug": "subscribe-highdegree",
-      "title": "Subscribe HighDegree* Marketing"
-    }
-  ],
+  "pages": [],
   "posts": [
     {
       "date": "2026-10-18T18:24:32",
